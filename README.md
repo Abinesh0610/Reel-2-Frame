@@ -1,9 +1,9 @@
-# 🎬 Video → Frames Extractor
+#  Video → Frames Extractor
 ### Annotation-ready frame extraction pipeline
 
 ---
 
-## 📦 Package Structure
+##  Package Structure
 
 ```
 video_to_frames/
@@ -12,10 +12,10 @@ video_to_frames/
 ├── requirements.txt        ← Python dependencies
 ├── README.md               ← You are here
 │
-├── input/                  ← 📥 DROP YOUR VIDEOS HERE
+├── input/                  ←  DROP YOUR VIDEOS HERE
 │   └── (your_video.mp4)
 │
-├── output/                 ← 📤 FRAMES SAVED HERE (auto-created)
+├── output/                 ←  FRAMES SAVED HERE (auto-created)
 │   └── your_video/
 │       ├── frame_000000.jpg
 │       ├── frame_000001.jpg
@@ -28,7 +28,7 @@ video_to_frames/
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ```bash
 # 1. Install dependencies
@@ -45,7 +45,7 @@ python extract_frames.py
 
 ---
 
-## ⚙️ All Options
+##  All Options
 
 | Flag | Default | Description |
 |------|---------|-------------|
@@ -84,7 +84,7 @@ python extract_frames.py --fps 10 --format png --resize 1920 1080 --prefix cam_f
 
 ---
 
-## 🏭 What Do Tesla & Waymo Use?
+##  What Do Tesla & Waymo Use?
 
 ### Waymo
 - Captures sensor data at **10 Hz** (10 frames/sec = 1 frame every 0.1s)
@@ -102,7 +102,7 @@ python extract_frames.py --fps 10 --format png --resize 1920 1080 --prefix cam_f
 
 ---
 
-## 🎯 Recommended FPS for Your Use Case
+##  Recommended FPS for Your Use Case
 
 | Use Case | Recommended FPS | Frames / 1-min video |
 |----------|----------------|----------------------|
@@ -114,14 +114,14 @@ python extract_frames.py --fps 10 --format png --resize 1920 1080 --prefix cam_f
 | Medical imaging (endoscopy, surgery) | **1–2 fps** | ~60–120 |
 | Drone / aerial surveillance | **2–5 fps** | 120–300 |
 
-**💡 Rule of thumb:**
+** Rule of thumb:**
 - **Slow-moving or static scenes** → 1–2 fps
 - **Normal human activity** → 2–5 fps
 - **Fast-moving vehicles / sports** → 5–10 fps
 
 ---
 
-## 📄 metadata.json
+##  metadata.json
 
 Each output folder contains a `metadata.json` you can feed directly into annotation tools (CVAT, Label Studio, Roboflow, etc.):
 
@@ -146,7 +146,7 @@ Each output folder contains a `metadata.json` you can feed directly into annotat
 
 ---
 
-## 📋 Requirements
+##  Requirements
 
 ```
 opencv-python-headless
