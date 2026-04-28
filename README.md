@@ -159,7 +159,12 @@ pip install -r requirements.txt
 ```
 comments to Start this package:
 ```bash
-cd <Package name>
+unzip video_to_frames.zip
+cd video_to_frames
+python3 setup.py          # creates venv + installs deps
+bash run.sh               # run with defaults
+
+cd video_to_frames
 source venv/bin/activate #to run the package in virtual environment
 python3 extract_frames.py
 ```
