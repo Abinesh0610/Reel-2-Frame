@@ -1,0 +1,9 @@
+2026-04-28 14:39:52,344  INFO      Video: input.mp4
+2026-04-28 14:39:52,344  INFO      Resolution: 854x480
+2026-04-28 14:39:52,344  INFO      Duration: 00:01:00 (60.03s)
+2026-04-28 14:39:52,344  INFO      Native FPS: 29.97
+2026-04-28 14:39:52,344  INFO      Target FPS: 20.0, interval: every 1 frames
+2026-04-28 14:39:52,344  INFO      Estimated output: ~1799 frames
+2026-04-28 14:39:52,344  INFO      Output: /home/bits/video_to_frames/output/input
+2026-04-28 14:39:54,210  INFO      Saved 1799 frames in 1.86s
+2026-04-28 14:39:54,210  INFO      Metadata written to /home/bits/video_to_frames/output/input/metadata.json

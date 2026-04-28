@@ -1,0 +1,9 @@
+2026-04-28 14:25:46,187  INFO      Video: 20260427_142835.mp4
+2026-04-28 14:25:46,187  INFO      Resolution: 2336x1080
+2026-04-28 14:25:46,187  INFO      Duration: 00:00:52 (52.14s)
+2026-04-28 14:25:46,187  INFO      Native FPS: 29.97
+2026-04-28 14:25:46,187  INFO      Target FPS: 10, interval: every 3 frames
+2026-04-28 14:25:46,187  INFO      Estimated output: ~521 frames
+2026-04-28 14:25:46,187  INFO      Output: /home/bits/video_to_frames/output/20260427_142835
+2026-04-28 14:25:55,054  INFO      Saved 521 frames in 8.87s
+2026-04-28 14:25:55,054  INFO      Metadata written to /home/bits/video_to_frames/output/20260427_142835/metadata.json
