@@ -157,3 +157,10 @@ Install:
 ```bash
 pip install -r requirements.txt
 ```
+comments to Start this package:
+```bash
+cd <Package name>
+source venv/bin/activate #to run the package in virtual environment
+python3 extract_frames.py
+```
+
